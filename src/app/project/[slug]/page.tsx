@@ -5,9 +5,9 @@ import ThemeToggle from '@/components/ThemeToggle';
 import type { Metadata } from 'next';
 
 interface ProjectPageProps {
-  params: {
+  params: Promise<{
     slug: string;
-  };
+  }>;
 }
 
 export async function generateStaticParams() {
