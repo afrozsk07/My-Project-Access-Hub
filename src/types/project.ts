@@ -7,4 +7,15 @@ export interface Project {
   liveUrl: string;
   githubUrl: string;
   category: string;
+  credentials?: {
+    admin: {
+      email: string;
+      password: string;
+    };
+    user: {
+      email: string;
+      password: string;
+      role: string;
+    };
+  };
 }

@@ -19,7 +19,18 @@ export const projects: Project[] = [
     technologies: ['React', 'Redux Toolkit', 'Node.js', 'MongoDB', 'Express', 'JWT'],
     liveUrl: 'https://attendance-frontend-beta-plum.vercel.app/',
     githubUrl: 'https://github.com/afrozsk07/Employee-Attendance-System',
-    category: 'Enterprise Software'
+    category: 'Enterprise Software',
+    credentials: {
+      admin: {
+        email: 'manager@example.com',
+        password: 'manager123'
+      },
+      user: {
+        email: 'employee@example.com',
+        password: 'employee123',
+        role: 'Employee'
+      }
+    }
   },
   {
     slug: 'greensync',
@@ -29,7 +40,18 @@ export const projects: Project[] = [
     technologies: ['Next.js', 'TypeScript', 'PostgreSQL', 'Supabase Authentication', 'Recharts'],
     liveUrl: 'https://greensync-phi.vercel.app/',
     githubUrl: 'https://github.com/afrozsk07/GreenSync',
-    category: 'Environmental Tech'
+    category: 'Environmental Tech',
+    credentials: {
+      admin: {
+        email: 'admin@greensync.com',
+        password: 'admin123'
+      },
+      user: {
+        email: 'user1@greensync.com',
+        password: '123user1',
+        role: 'User'
+      }
+    }
   },
   {
     slug: 'gamehub',
