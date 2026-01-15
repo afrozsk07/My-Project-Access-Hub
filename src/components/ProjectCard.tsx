@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { Project } from '@/types/project';
+import StatusBadge from './StatusBadge';
 
 interface ProjectCardProps {
   project: Project;
@@ -9,12 +10,17 @@ interface ProjectCardProps {
 
 export default function ProjectCard({ project }: ProjectCardProps) {
   return (
-    <div className="bg-white dark:bg-gray-800 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 p-6 border border-gray-200 dark:border-gray-700">
-      <div className="flex justify-between items-start mb-3">
-        <h3 className="text-xl font-semibold text-gray-900 dark:text-white">
+    <div className="bg-white dark:bg-gray-800 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 p-6 border border-gray-200 dark:border-gray-700 relative">
+      {/* Status Badge - Top Right */}
+      <div className="absolute top-4 right-4">
+        <StatusBadge status={project.status} />
+      </div>
+
+      <div className="mb-3 pr-24">
+        <h3 className="text-xl font-semibold text-gray-900 dark:text-white mb-2">
           {project.title}
         </h3>
-        <span className="px-2 py-1 text-xs font-medium bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200 rounded-full">
+        <span className="inline-block px-2 py-1 text-xs font-medium bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200 rounded-full">
           {project.category}
         </span>
       </div>

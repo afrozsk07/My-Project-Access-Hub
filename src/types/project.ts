@@ -7,6 +7,7 @@ export interface Project {
   liveUrl: string;
   githubUrl: string;
   category: string;
+  status: 'Live' | 'In Development' | 'Beta' | 'Archived';
   credentials?: {
     admin: {
       email: string;

@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { getProjectBySlug, getAllProjectSlugs } from '@/data/projects';
 import ThemeToggle from '@/components/ThemeToggle';
 import ProjectActions from '@/components/ProjectActions';
+import StatusBadge from '@/components/StatusBadge';
 import type { Metadata } from 'next';
 
 interface ProjectPageProps {
@@ -62,16 +63,19 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
       </div>
 
       {/* Project Header */}
-      <div className="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-8 mb-8">
-        <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-6">
-          <div>
-            <h1 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-2">
-              {project.title}
-            </h1>
-            <span className="inline-block px-3 py-1 text-sm font-medium bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200 rounded-full">
-              {project.category}
-            </span>
-          </div>
+      <div className="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-8 mb-8 relative">
+        {/* Status Badge - Top Right */}
+        <div className="absolute top-6 right-6">
+          <StatusBadge status={project.status} />
+        </div>
+
+        <div className="mb-6 pr-32">
+          <h1 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-3">
+            {project.title}
+          </h1>
+          <span className="inline-block px-3 py-1 text-sm font-medium bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200 rounded-full">
+            {project.category}
+          </span>
         </div>
 
         <p className="text-gray-600 dark:text-gray-300 text-lg leading-relaxed mb-6">

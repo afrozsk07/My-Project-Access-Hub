@@ -9,7 +9,8 @@ export const projects: Project[] = [
     technologies: ['Python', 'TensorFlow', 'Flask', 'Docker'],
     liveUrl: 'https://github.com/afrozsk07',
     githubUrl: 'https://github.com/afrozsk07',
-    category: 'Machine Learning'
+    category: 'Machine Learning',
+    status: 'In Development'
   },
   {
     slug: 'employee-attendance-system',
@@ -20,6 +21,7 @@ export const projects: Project[] = [
     liveUrl: 'https://attendance-frontend-beta-plum.vercel.app/',
     githubUrl: 'https://github.com/afrozsk07/Employee-Attendance-System',
     category: 'Enterprise Software',
+    status: 'Live',
     credentials: {
       admin: {
         email: 'manager@example.com',
@@ -41,6 +43,7 @@ export const projects: Project[] = [
     liveUrl: 'https://greensync-phi.vercel.app/',
     githubUrl: 'https://github.com/afrozsk07/GreenSync',
     category: 'Environmental Tech',
+    status: 'Live',
     credentials: {
       admin: {
         email: 'admin@greensync.com',
@@ -61,7 +64,8 @@ export const projects: Project[] = [
     technologies: ['Python', 'Flask', 'HTML5', 'Tailwind CSS', 'JavaScript'],
     liveUrl: 'https://game-hub-rho-liart-39.vercel.app/',
     githubUrl: 'https://github.com/afrozsk07/GameHub',
-    category: 'Gaming'
+    category: 'Gaming',
+    status: 'Live'
   }
 ];
 

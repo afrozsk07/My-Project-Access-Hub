@@ -10,8 +10,11 @@ interface ProjectActionsProps {
 
 export default function ProjectActions({ project }: ProjectActionsProps) {
   const [showModal, setShowModal] = useState(false);
+  const isInDevelopment = project.status === 'In Development';
 
   const handleVisitProject = () => {
+    if (isInDevelopment) return;
+    
     if (project.credentials) {
       setShowModal(true);
     } else {
@@ -29,12 +32,17 @@ export default function ProjectActions({ project }: ProjectActionsProps) {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         <button
           onClick={handleVisitProject}
-          className="flex items-center justify-center px-6 py-4 bg-green-600 hover:bg-green-700 text-white font-semibold rounded-lg transition-colors duration-200 shadow-md hover:shadow-lg"
+          disabled={isInDevelopment}
+          className={`flex items-center justify-center px-6 py-4 font-semibold rounded-lg transition-colors duration-200 shadow-md ${
+            isInDevelopment
+              ? 'bg-gray-400 dark:bg-gray-600 text-gray-200 dark:text-gray-400 cursor-not-allowed'
+              : 'bg-green-600 hover:bg-green-700 text-white hover:shadow-lg'
+          }`}
         >
           <svg className="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
           </svg>
-          Visit Project
+          {isInDevelopment ? 'Coming Soon' : 'Visit Project'}
         </button>
         
         <a
