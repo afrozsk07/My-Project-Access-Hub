@@ -66,6 +66,17 @@ export const projects: Project[] = [
     githubUrl: 'https://github.com/afrozsk07/GameHub',
     category: 'Gaming',
     status: 'Live'
+  },
+  {
+    slug: 'ebms',
+    title: 'EBMS (Emergency Blood Mobilization System)',
+    description: 'A comprehensive emergency blood mobilization system designed to connect blood donors, hospitals, and blood banks in critical situations. The platform will feature real-time blood availability tracking, emergency alerts, donor management, and location-based matching to save lives during medical emergencies.',
+    shortDescription: 'Emergency blood mobilization and donor management platform',
+    technologies: ['React', 'Node.js', 'MongoDB', 'Socket.io', 'Android Studio', 'Google Maps API', 'Push Notifications'],
+    liveUrl: '#',
+    githubUrl: '#',
+    category: 'Healthcare',
+    status: 'Ideation'
   }
 ];
 

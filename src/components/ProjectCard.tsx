@@ -16,8 +16,8 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         <StatusBadge status={project.status} />
       </div>
 
-      <div className="mb-3 pr-24">
-        <h3 className="text-xl font-semibold text-gray-900 dark:text-white mb-2">
+      <div className="mb-3 pr-20 sm:pr-24">
+        <h3 className="text-lg sm:text-xl font-semibold text-gray-900 dark:text-white mb-2 leading-tight">
           {project.title}
         </h3>
         <span className="inline-block px-2 py-1 text-xs font-medium bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200 rounded-full">
